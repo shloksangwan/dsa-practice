@@ -16,6 +16,7 @@ codechef/     one file per problem, named <problem-code>-<slug>.<ext>
 
 Every solution starts with a short header: the problem link, the idea in one or two lines,
 and the time and space complexity.
+To start a new solution, copy [`TEMPLATE.py`](TEMPLATE.py) or [`TEMPLATE.js`](TEMPLATE.js); both already have this header.
 
 ## Progress
 
