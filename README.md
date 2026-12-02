@@ -22,7 +22,7 @@ To start a new solution, copy [`TEMPLATE.py`](TEMPLATE.py) or [`TEMPLATE.js`](TE
 
 | Platform   | Solved |
 |------------|--------|
-| LeetCode   | <span id="lc-solved">14</span> |
+| LeetCode   | <span id="lc-solved">16</span> |
 | Codeforces | <span id="cf-solved">7</span> |
 | CodeChef   | <span id="cc-solved">116</span> |
 
