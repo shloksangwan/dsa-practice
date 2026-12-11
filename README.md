@@ -22,9 +22,9 @@ To start a new solution, copy [`TEMPLATE.py`](TEMPLATE.py) or [`TEMPLATE.js`](TE
 
 | Platform   | Solved |
 |------------|--------|
-| LeetCode   | <span id="lc-solved">27</span> |
-| Codeforces | <span id="cf-solved">12</span> |
-| CodeChef   | <span id="cc-solved">135</span> |
+| LeetCode   | <span id="lc-solved">28</span> |
+| Codeforces | <span id="cf-solved">13</span> |
+| CodeChef   | <span id="cc-solved">136</span> |
 
 The counts update automatically every night at 12:00 AM IST.
 
